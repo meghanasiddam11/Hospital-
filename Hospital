@@ -1,0 +1,88 @@
+healthcare-queue-system/
+│
+├── src/main/java/com/healthcare/
+│   ├── HealthcareApplication.java
+│
+│   ├── config/
+│   │   ├── SecurityConfig.java
+│   │   ├── JwtAuthenticationFilter.java
+│   │   ├── JwtUtil.java
+│   │   ├── WebSocketConfig.java
+│   │   └── SchedulerConfig.java
+│
+│   ├── controller/
+│   │   ├── AuthController.java
+│   │   ├── PatientController.java
+│   │   ├── DoctorController.java
+│   │   ├── AdminController.java
+│   │   └── AppointmentController.java
+│
+│   ├── dto/
+│   │   ├── AuthRequest.java
+│   │   ├── AuthResponse.java
+│   │   ├── AppointmentRequest.java
+│   │   ├── DoctorScheduleDTO.java
+│   │   └── QueueStatusDTO.java
+│
+│   ├── entity/
+│   │   ├── User.java
+│   │   ├── Doctor.java
+│   │   ├── Patient.java
+│   │   ├── Appointment.java
+│   │   └── Schedule.java
+│
+│   ├── repository/
+│   │   ├── UserRepository.java
+│   │   ├── DoctorRepository.java
+│   │   ├── PatientRepository.java
+│   │   ├── AppointmentRepository.java
+│   │   └── ScheduleRepository.java
+│
+│   ├── service/
+│   │   ├── AuthService.java
+│   │   ├── UserService.java
+│   │   ├── AppointmentService.java
+│   │   ├── DoctorService.java
+│   │   ├── QueueService.java
+│   │   └── NotificationService.java
+│
+│   ├── service/impl/
+│   │   ├── AuthServiceImpl.java
+│   │   ├── UserServiceImpl.java
+│   │   ├── AppointmentServiceImpl.java
+│   │   ├── DoctorServiceImpl.java
+│   │   ├── QueueServiceImpl.java
+│   │   └── NotificationServiceImpl.java
+│
+│   ├── security/
+│   │   ├── CustomUserDetailsService.java
+│   │   ├── CustomUserDetails.java
+│   │   └── JwtAuthenticationEntryPoint.java
+│
+│   ├── websocket/
+│   │   ├── QueueUpdatePublisher.java
+│   │   └── QueueUpdateListener.java
+│
+│   ├── scheduler/
+│   │   └── AppointmentReminderScheduler.java
+│
+│   ├── exception/
+│   │   ├── GlobalExceptionHandler.java
+│   │   ├── ResourceNotFoundException.java
+│   │   └── UnauthorizedException.java
+│
+│   └── util/
+│       ├── Constants.java
+│       └── MapperUtil.java
+│
+├── src/main/resources/
+│   ├── application.properties
+│   ├── application-dev.properties
+│   ├── application-prod.properties
+│   └── data.sql (optional)
+│
+├── src/test/java/com/healthcare/
+│   └── HealthcareApplicationTests.java
+│
+├── pom.xml
+└── README.md
